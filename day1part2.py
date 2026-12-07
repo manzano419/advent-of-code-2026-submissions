@@ -8,15 +8,14 @@ with open("input1day1.txt") as f:
 
 count = {}
 
-top_three = Counter(input).most_common()[:-4:-1]
-print(top_three)
+least_three = Counter(input).most_common()[:-4:-1]
+print(least_three)
 
 value = 0
-for i in top_three:
+for i in least_three:
     if value == 0:
         value = i[0]
     else:
         value *= i[0]
-
 print(value)
     
